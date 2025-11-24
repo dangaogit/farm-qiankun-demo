@@ -1,0 +1,27 @@
+{
+  "name": "@demo/farm-plugin-qiankun-protocol",
+  "version": "0.0.1",
+  "description": "farm qiankun plugin protocol",
+  "type": "module",
+  "main": "./dist/cjs/qiankun-farm-plugin-helper.cjs",
+  "module": "./dist/esm/qiankun-farm-plugin-helper.mjs",
+  "types": "./dist/qiankun-farm-plugin-helper.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/qiankun-farm-plugin-helper.d.ts",
+      "import": "./dist/esm/qiankun-farm-plugin-helper.mjs",
+      "require": "./dist/cjs/qiankun-farm-plugin-helper.cjs"
+    }
+  },
+  "scripts": {
+    "build": "farm build"
+  },
+  "keywords": [
+    "farm",
+    "qiankun"
+  ],
+  "devDependencies": {
+    "typescript": "5.8.2",
+    "@farmfe/core": "2.0.0-beta.9"
+  }
+}
